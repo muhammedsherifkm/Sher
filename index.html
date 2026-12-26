@@ -457,9 +457,9 @@
         <i class="ti ti-login"></i> Sign in as Shop Owner
       </button>
       <div class="divider">or</div>
-      <button class="btn btn-outline btn-full">
-        <i class="ti ti-brand-google"></i> Continue with Google
-      </button>
+<button class="google-btn" onclick="loginWithGoogle()">
+    Continue with Google
+</button>
       <div class="auth-footer">New shop? <a href="#" class="green">Register your business</a></div>
     </div>
   </div>
@@ -787,5 +787,10 @@
     overlay.addEventListener('click', e => { if (e.target === overlay) closeModal(); });
   });
 </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+
+<script src="auth.js"></script>
 </body>
 </html
