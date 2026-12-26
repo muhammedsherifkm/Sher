@@ -416,9 +416,11 @@
         <i class="ti ti-login"></i> Sign in as Job Seeker
       </button>
       <div class="divider">or</div>
-      <button class="btn btn-outline btn-full">
-        <i class="ti ti-brand-google"></i> Continue with Google
-      </button>
+     <button class="btn btn-outline btn-full"
+        onclick="loginWithGoogle('seeker')">
+    <i class="ti ti-brand-google"></i>
+    Continue with Google
+</button>
       <div class="auth-footer">New here? <a href="#">Create a free account</a></div>
     </div>
   </div>
@@ -457,7 +459,9 @@
         <i class="ti ti-login"></i> Sign in as Shop Owner
       </button>
       <div class="divider">or</div>
-<button class="google-btn" onclick="loginWithGoogle()">
+<button class="btn btn-green btn-full"
+        onclick="loginWithGoogle('owner')">
+    <i class="ti ti-brand-google"></i>
     Continue with Google
 </button>
       <div class="auth-footer">New shop? <a href="#" class="green">Register your business</a></div>
